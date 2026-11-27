@@ -161,3 +161,9 @@ It helped us understand how data analytics can be used to identify business tren
 **Project Category:** Data Analytics | E-commerce Analytics | Business Intelligence
 
 **Tools:** MySQL | Excel | Tableau | Power BI
+
+<img width="1856" height="611" alt="image" src="https://github.com/user-attachments/assets/ed7ebbfd-1c0c-46a8-897f-b15cb5ae25d7" />
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/bf49523c-3d36-4c1c-8562-5b5a23ad0ceb" />
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/722b61bf-0ddf-4ca1-bdf5-f98d824d886a" />
